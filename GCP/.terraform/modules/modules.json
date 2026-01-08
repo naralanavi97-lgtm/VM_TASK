@@ -1,1 +1,0 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"http_hc","Source":"./Modules/Healthcheck","Dir":"Modules/Healthcheck"},{"Key":"lb","Source":"./Modules/LB","Dir":"Modules/LB"},{"Key":"mig","Source":"./Modules/MIG","Dir":"Modules/MIG"},{"Key":"vpc","Source":"./Modules/vpc","Dir":"Modules/vpc"}]}
